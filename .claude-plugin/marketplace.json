@@ -1,0 +1,6 @@
+{
+  "name": "smol-guru-telugu",
+  "metadata": {"description": "Telugu reading, story and vocabulary practice from smol.guru."},
+  "owner": {"name": "smol.guru"},
+  "plugins": [{"name": "baala-shiksha-tutor", "source": "./", "description": "Six guided Telugu learning skills with Baala Shiksha."}]
+}

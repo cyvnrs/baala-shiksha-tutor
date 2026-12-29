@@ -1,0 +1,12 @@
+{
+  "name": "baala-shiksha-tutor",
+  "displayName": "Baala Shiksha – Socratic Telugu Tutor",
+  "version": "1.0.0",
+  "description": "Learn Telugu one question at a time. Practise letters, predict story endings, read aloud and review vocabulary with hints from a Socratic tutor.",
+  "author": {"name": "smol.guru", "url": "https://baalashiksha.smol.guru/"},
+  "homepage": "https://baalashiksha.smol.guru/",
+  "privacyPolicyUrl": "https://baalashiksha.smol.guru/privacy",
+  "repository": "https://github.com/cyvnrs/baala-shiksha-tutor",
+  "license": "Proprietary",
+  "keywords": ["telugu", "learn-telugu", "education", "language-learning", "socratic-tutor", "reading"]
+}

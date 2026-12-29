@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "baala-shiksha": {"type": "http", "url": "https://baalashiksha.smol.guru/mcp"}
+  }
+}
